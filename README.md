@@ -1,58 +1,98 @@
-<h1 align="center">Hi, I'm Shreya 👋</h1>
+<h1 align="center">Shreya Kumari</h1>
 <h3 align="center">Software Engineer in Test | AI Systems | Distributed Systems | MS CS '26</h3>
+
+<p align="center">
+San Francisco, CA <br>
+Incoming M.S. Computer Science – May 2026
+</p>
 
 ---
 
-## 🚀 What I Build
+## 🚀 Engineering Profile
 
-I design scalable automation architecture for:
+Software Engineer in Test with 4.5+ years of experience designing automation architecture for:
 
 - AI/ML pipelines
 - Distributed microservices
-- High-scale backend systems
+- High-scale web platforms (4M+ users)
 
-Focused on reliability, CI/CD integration, and production-grade validation.
+I focus on building scalable, CI-integrated validation systems that reduce regression time and improve production reliability.
 
 ---
 
-## 📊 Engineering Impact
+## 📊 Impact Highlights
 
-✔ Reduced regression time by 30–50%  
-✔ Automated testing across 10+ microservices  
+✔ Reduced regression execution time by 30–50%  
+✔ Increased automated coverage by 45%  
+✔ Reduced post-release incidents by 35–40%  
 ✔ Performance tested systems at 10k+ concurrent users  
-✔ Reduced production defects by 35–40%  
+✔ Architected automation frameworks across 10+ microservices  
 
 ---
 
-## 🛠 Core Expertise
+## 🧠 Core Strengths
 
-Automation Architecture  
-Playwright | PyTest | Selenium  
+### Automation Architecture
+- Playwright + PyTest framework design (greenfield)
+- Reusable fixtures & scalable test structure
+- Multi-environment configuration (dev / stage / prod)
+- Contract & schema validation
 
-API & Distributed Systems Testing  
-REST | WebSocket | Contract Testing  
+### AI / Distributed Systems Testing
+- Async workflow validation
+- Bulk ingestion testing (10k+ documents)
+- REST & WebSocket verification
+- State transition & failure recovery validation
 
-CI/CD & DevOps  
-GitHub Actions | Docker  
-
-Performance & Observability  
-JMeter | Splunk | Datadog  
-
-Cloud  
-AWS | Linux  
-
----
-
-## 🔥 Highlight Projects
-
-### Cloud Monitoring System
-Scalable backend monitoring with alerting and distributed health checks.
-
-### Document & API Classifier
-AI-integrated document validation with schema-based API enforcement.
+### CI/CD & Reliability Engineering
+- GitHub Actions + Docker pipelines
+- Parallel execution optimization
+- PR-level regression gates
+- Root cause analysis using Splunk & Datadog
 
 ---
 
-## 🎯 Currently Targeting
+## 🛠 Technical Stack
 
-Software Engineer in Test (Platform / AI Systems / Infra)
+Languages:  
+Python | JavaScript | TypeScript | Java | SQL  
+
+Automation:  
+Playwright | Selenium | PyTest | TestNG | Robot Framework  
+
+API & Integration:  
+REST | GraphQL | WebSocket | Contract Testing  
+
+DevOps:  
+GitHub Actions | Jenkins | GitLab CI | Docker  
+
+Cloud & Infra:  
+AWS (S3, EC2, ECS) | Linux  
+
+Performance:  
+JMeter | Load Testing | SLA Monitoring  
+
+---
+
+## 🔥 Selected Projects
+
+### API Automator
+Data-driven REST API validation framework featuring:
+- Schema contract enforcement
+- JSON diff reporting
+- Multi-environment CI integration
+
+### CloudMover
+End-to-end backend validation for cloud migration workflows:
+- Authentication & permission boundary testing
+- Workflow lifecycle validation
+- Data integrity assurance
+
+---
+
+## 🎯 Currently Seeking
+
+Software Engineer in Test  
+Platform / AI Systems / Infrastructure Quality Engineering  
+
+I build systems that enable teams to ship faster and safer.
