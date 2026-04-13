@@ -1,98 +1,93 @@
 <h1 align="center">Shreya Kumari</h1>
-<h3 align="center">Software Engineer in Test | AI Systems | Distributed Systems | MS CS '26</h3>
+<h3 align="center">Software Development Engineer in Test | Distributed Systems | AI Systems | MS CS '26</h3>
 
 <p align="center">
-San Francisco, CA <br>
-Incoming M.S. Computer Science – May 2026
+San Francisco, CA • Open to Relocate <br>
+<a href="https://linkedin.com/in/ishreyakumari">LinkedIn</a> • 
+<a href="https://github.com/ishreyakumari">GitHub</a>
 </p>
 
 ---
 
-## 🚀 Engineering Profile
+## 🚀 Professional Summary
 
-Software Engineer in Test with 4.5+ years of experience designing automation architecture for:
+SDET with **5+ years of experience** owning end-to-end quality engineering for **distributed microservices, AI pipelines, and high-scale platforms (4M+ users)**.
 
-- AI/ML pipelines
-- Distributed microservices
-- High-scale web platforms (4M+ users)
-
-I focus on building scalable, CI-integrated validation systems that reduce regression time and improve production reliability.
+Expert in building **scalable automation frameworks, CI/CD validation systems, and system-level test strategies** that improve release reliability and accelerate engineering velocity.
 
 ---
 
-## 📊 Impact Highlights
+## 📊 Key Impact
 
-✔ Reduced regression execution time by 30–50%  
-✔ Increased automated coverage by 45%  
-✔ Reduced post-release incidents by 35–40%  
-✔ Performance tested systems at 10k+ concurrent users  
-✔ Architected automation frameworks across 10+ microservices  
+- Reduced regression cycles by **45–60%** through parallel automation frameworks  
+- Improved pre-release defect detection by **40%+** using CI/CD orchestration & PR gating  
+- Reduced production defects by **35%** in high-scale distributed systems  
+- Built automation across **15+ microservices** with service isolation  
+- Performance tested systems at **10k+ concurrent users**  
 
 ---
 
-## 🧠 Core Strengths
+## 🧠 Core Expertise
 
-### Automation Architecture
-- Playwright + PyTest framework design (greenfield)
-- Reusable fixtures & scalable test structure
-- Multi-environment configuration (dev / stage / prod)
-- Contract & schema validation
+### Automation & Test Architecture
+- Distributed **PyTest & Playwright frameworks** (greenfield + scalable design)
+- Parallel execution, flaky test reduction, and environment isolation
+- Reusable test architecture, fixtures, and modular design patterns
+- API contract testing & schema validation
 
-### AI / Distributed Systems Testing
-- Async workflow validation
-- Bulk ingestion testing (10k+ documents)
-- REST & WebSocket verification
-- State transition & failure recovery validation
+### Distributed Systems & AI Testing
+- End-to-end validation of **AI/LLM workflows & knowledge graph pipelines**
+- Async workflows and **non-deterministic system validation**
+- REST, GraphQL, and WebSocket testing
+- Bulk data validation (10k+ records) and state consistency checks
 
 ### CI/CD & Reliability Engineering
-- GitHub Actions + Docker pipelines
-- Parallel execution optimization
-- PR-level regression gates
-- Root cause analysis using Splunk & Datadog
+- GitHub Actions, Jenkins, GitLab CI with **PR-level quality gates**
+- Automated failure diagnostics and reporting pipelines
+- Observability-driven debugging (Datadog, Splunk)
+- Test data management and environment consistency strategies
 
 ---
 
-## 🛠 Technical Stack
+## 🛠 Technical Skills
 
-Languages:  
-Python | JavaScript | TypeScript | Java | SQL  
+**Languages:** Python, JavaScript, TypeScript, Java, SQL  
 
-Automation:  
-Playwright | Selenium | PyTest | TestNG | Robot Framework  
+**Automation:** Playwright, Selenium, Appium, PyTest, TestNG  
 
-API & Integration:  
-REST | GraphQL | WebSocket | Contract Testing  
+**API & Systems:** REST, GraphQL, WebSocket, Contract Testing  
 
-DevOps:  
-GitHub Actions | Jenkins | GitLab CI | Docker  
+**DevOps & Cloud:** GitHub Actions, Jenkins, GitLab CI, Docker, AWS (EC2, S3, ECS)  
 
-Cloud & Infra:  
-AWS (S3, EC2, ECS) | Linux  
-
-Performance:  
-JMeter | Load Testing | SLA Monitoring  
+**Performance & Observability:** JMeter, Locust, Datadog, Splunk  
 
 ---
 
 ## 🔥 Selected Projects
 
-### API Automator
-Data-driven REST API validation framework featuring:
-- Schema contract enforcement
-- JSON diff reporting
-- Multi-environment CI integration
+### API Automator  
+Python-based API automation framework with:
+- Schema contract validation  
+- Parallel execution across environments  
+- CI-integrated reporting and JSON diff analysis  
 
-### CloudMover
-End-to-end backend validation for cloud migration workflows:
-- Authentication & permission boundary testing
-- Workflow lifecycle validation
-- Data integrity assurance
+🔗 https://github.com/ishreyakumari/API-Testing-Agent  
+
+---
+
+### CloudMover  
+End-to-end validation for distributed cloud migration workflows:
+- Authentication and authorization validation  
+- Workflow lifecycle and integration testing  
+- Data integrity and cross-service consistency  
+
+🔗 https://github.com/ishreyakumari/CloudMover  
 
 ---
 
 ## 🎯 Currently Seeking
 
-Software Engineer in Test  
-Platform / AI Systems / Infrastructure Quality Engineering  
+**Software Development Engineer in Test (SDET)**  
+Platform • Infrastructure • AI Systems
 
-I build systems that enable teams to ship faster and safer.
+I build **scalable quality systems that enable fast, reliable releases in complex distributed environments.**
